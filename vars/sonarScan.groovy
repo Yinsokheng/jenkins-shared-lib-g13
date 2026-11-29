@@ -1,6 +1,6 @@
 def call(String name,String key ,String version){
-        withSonarQubeEnv(credentialsId: 'SONAR-TOKEN',
-         installationName: 'sonar-scanner') {
+        withSonarQubeEnv(credentialsId: 'sonarqube-token',
+         installationName: 'sonarqube') {
                 script{
                     sh """
                     ${scannerHome}/bin/sonar-scanner \
