@@ -2,6 +2,6 @@ def call() {
     sh """
         whoami
         curl ifconfig.me
-        echo "Welcome to share library"
+        echo "Welcome to Shared Library"
     """
 }
